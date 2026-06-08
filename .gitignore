@@ -1,0 +1,17 @@
+# Segredos e config local — NUNCA commitar
+local.settings.json
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Azure Functions
+.python_packages/
+bin/
+obj/
+
+# Dados (opcional: PDFs grandes nao precisam ir pro repo)
+data/*.pdf
