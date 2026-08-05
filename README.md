@@ -5,8 +5,6 @@ sobre uma base documental (manuais do IRPF da Receita Federal) usando
 **Azure OpenAI** para embeddings e geração, e **Azure AI Search** como banco
 vetorial. A API é exposta via **Azure Functions** (Python v2).
 
-> **Vídeo da demonstração:** _[INSIRA AQUI O LINK — YouTube/Drive/OneDrive]_
-
 ---
 
 ## 1. Visão geral
