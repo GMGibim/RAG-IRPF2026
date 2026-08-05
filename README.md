@@ -1,5 +1,7 @@
 # RAG com Azure AI Services — Manuais do IRPF (Receita Federal)
 
+> **EN** · RAG application answering natural-language questions over Brazilian federal tax (IRPF) manuals, with grounded answers and source citations. **Azure OpenAI** (GPT-4o + text-embedding-3-small) · **Azure AI Search** (vector store, HNSW) · **Azure Functions** (Python v2 API) · **Bicep** IaC. Ingestion pipeline: PDF → recursive chunking → embeddings → vector index.
+
 Aplicação de **RAG (Retrieval-Augmented Generation)** que responde perguntas
 sobre uma base documental (manuais do IRPF da Receita Federal) usando
 **Azure OpenAI** para embeddings e geração, e **Azure AI Search** como banco
