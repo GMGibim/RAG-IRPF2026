@@ -42,7 +42,7 @@ upload no índice do AI Search. Roda pelo script `scripts/ingest_local.py`.
 ## 3. Estrutura do projeto
 
 ```
-projeto-final/
+rag-irpf/
 ├── function_app.py          # API: /api/query e /api/health
 ├── host.json
 ├── requirements.txt
